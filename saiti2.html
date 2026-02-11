@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<title>კიბერუსაფრთხოება | გორის მე-10 საჯარო სკოლა</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg,#000814 0%,#001d3d 50%,#000814 100%); color:#00ffcc; overflow-x:hidden;}
+header { background: linear-gradient(135deg,#001d3d 0%,#003566 100%); padding:40px; text-align:center; border-bottom:3px solid #00ffcc; border-bottom-right-radius:20px;}
+header h1 { font-size:48px; color:#00ffcc; text-shadow:0 0 20px #00ffcc,0 0 40px #00ffcc40;}
+header p { font-size:18px; color:#00ffcc; opacity:0.8; }
+nav { background: linear-gradient(90deg,#003566 0%,#004b87 50%,#003566 100%); padding:15px; text-align:center; position:sticky; top:0; z-index:100; }
+nav a { color:#00ffcc; text-decoration:none; margin:0 15px; font-weight:bold; font-size:14px; }
+nav a:hover { color:white; }
+section { padding:50px 20px; max-width:1200px; margin:auto; }
+h2 { font-size:36px; margin-bottom:25px; color:#00ffcc; text-shadow:0 0 10px #00ffcc;}
+.card { background: linear-gradient(135deg,#001d3d 0%,#003566 100%); padding:25px; border-radius:15px; margin-bottom:30px; border-left:4px solid #00ffcc;}
+.quiz-question { margin:20px 0; padding:15px; background:rgba(0,255,204,0.05); border-radius:8px; border-left:3px solid #00ffcc;}
+.quiz-question p { margin-bottom:10px; font-weight:bold; color:white; }
+.quiz-option { margin:5px 0; }
+.quiz-option input[type="radio"] { margin-right:10px; accent-color:#00ffcc; }
+.feedback { margin-left:10px; font-weight:bold; display:none; }
+.correct { color:#00ff00;}
+.incorrect { color:#ff4444;}
+button { background:linear-gradient(135deg,#00ffcc 0%,#00e6b8 100%); color:#000814; padding:12px 25px; border:none; border-radius:8px; cursor:pointer; font-weight:bold; margin-top:10px;}
+button:hover { background:white; transform:translateY(-3px);}
+.score-display { margin-top:20px; padding:15px; border:2px solid #00ffcc; border-radius:10px; font-size:18px; background:rgba(0,255,204,0.1); text-align:center; display:none;}
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.gallery-item { border:2px solid #00ffcc; border-radius:15px; overflow:hidden; background: linear-gradient(135deg,#001d3d 0%,#003566 100%);}
+.gallery-image { width:100%; height:180px; background-size:cover; background-position:center;}
+.gallery-text { padding:15px; text-align:center; }
+.gallery-text h3 { color:#00ffcc; margin-bottom:8px; }
+.video-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px;}
+.video-card { background:rgba(0,61,93,0.7); border:2px solid #00ffcc; border-radius:10px; padding:15px; text-align:center;}
+.video-card h3 { color:#00ffcc; font-size:16px; margin-bottom:10px;}
+.video-card a { background:linear-gradient(135deg,#00ffcc 0%,#00e6b8 100%); color:#000814; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:bold;}
+.video-card a:hover { transform:scale(1.05); }
+footer { text-align:center; background: linear-gradient(135deg,#001d3d 0%,#003566 100%); padding:30px; border-top:3px solid #00ffcc; }
+footer p { color:#00ffcc; font-size:14px;}
+footer .school-name { font-size:24px; font-weight:bold; color:#00ffcc; text-shadow:0 0 10px #00ffcc,0 0 20px #00e6b8; margin-top:10px;}
+footer img { width:100px; border-radius:10px; margin-top:15px; border:2px solid #00ffcc;}
+@media(max-width:768px){ h1{font-size:32px;} h2{font-size:28px;} }
+</style>
+</head>
+<body>
+
+<header>
+<h1>🛡️ კიბერუსაფრთხოების ცენტრი 🛡️</h1>
+<p>გორის მე-10 საჯარო სკოლა</p>
+</header>
+
+<nav>
+<a href="#about">📋 შესავალი</a>
+<a href="#gallery">🖼️ კიბერ შეტევები</a>
+<a href="#quiz">📝 ტესტი</a>
+<a href="#video">🎥 ვიდეოები</a>
+</nav>
+
+<section id="about">
+<h2>🎯 პროექტის მიზანი</h2>
+<div class="card">
+<p>ეს პლატფორმა შექმნილია გორის მე-10 საჯარო სკოლის მოსწავლეებისთვის, რათა განვითარდეს კიბერუსაფრთხოების ცოდნა და პრაქტიკული უნარები. პროექტი მიზნად ისახავს უსაფრთხო ციფრული გარემოს შექმნას.</p>
+</div>
+</section>
+
+<section id="gallery">
+<h2>⚔️ კიბერ შეტევის სახეები</h2>
+<div class="gallery">
+<div class="gallery-item"><div class="gallery-image" style="background-image:url('https://humanfocus.co.uk/wp-content/uploads/what-is-cyber-security.jpg')"></div><div class="gallery-text"><h3>ფიშინგი</h3><p>ფიშინგი არის თაღლითობა, როცა ადამიანი თავს ასაღებს სანდო ორგანიზაციად და ცდილობს მოიპოვოს შენი პაროლი ან პირადი მონაცემები ყალბი ბმულის ან შეტყობინების საშუალებით.</p></div></div>
+<div class="gallery-item"><div class="gallery-image" style="background-image:url('https://blogcdn.gmass.co/blog/wp-content/uploads/2021/01/spamfolder-feat-redo-tinified.png')"></div><div class="gallery-text"><h3>მავნე პროგრამები</h3><p>მავნე პროგრამები — პროგრამებია, რომლებიც ზიანს აყენებს კომპიუტერს ან იპარავს მონაცემებს.</p></div></div>
+<div class="gallery-item"><div class="gallery-image" style="background-image:url('https://surfshark.com/wp-content/uploads/2021/04/URL_phishing_6.svg')"></div><div class="gallery-text"><h3>Spyware</h3><p>Spyware — მავნე პროგრამა, რომელიც ფარულად აგროვებს შენს პირად ინფორმაციას და უთვალთვალებს მომხმარებელს.</p></div></div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>📝 10-კითხვიანი ტესტი</h2>
+<div class="card">
+<!-- 10 კითხვა -->
+<div class="quiz-question">
+<p>1. რა არის ძლიერი პაროლი?</p>
+<div class="quiz-option"><input type="radio" name="q1" value="1"> რთული კომბინაცია ასოებით, ციფრებით და სიმბოლოებით <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q1" value="0"> 123456 <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q1" value="0"> დაბადების თარიღი <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>2. რა არის ფიშინგი?</p>
+<div class="quiz-option"><input type="radio" name="q2" value="1"> მავნე ელფოსტა, რომელიც გატყუებს <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q2" value="0"> უსაფრთხო ელფოსტა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q2" value="0"> კიბერუსაფრთხოების პროგრამა <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>3. რა არის მავნე პროგრამა?</p>
+<div class="quiz-option"><input type="radio" name="q3" value="1"> ვირუსი ან ტროჯანი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q3" value="0"> უსაფრთხო პროგრამა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q3" value="0"> საიტი <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>4. რა არის ორი ფაქტორული ავტენტიფიკაცია?</p>
+<div class="quiz-option"><input type="radio" name="q4" value="1"> პაროლი + ტოქენი/სმარტფონი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q4" value="0"> მხოლოდ პაროლი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q4" value="0"> მხოლოდ ტოქენი <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>5. რა არის სოციალური ინჟინერია?</p>
+<div class="quiz-option"><input type="radio" name="q5" value="1"> ფსიქოლოგიური მანიპულაცია ინფორმაციის მისაღებად <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q5" value="0"> ფიზიკური თავდასხმა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q5" value="0"> კომპიუტერული ვირუსი <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>6. რა უნდა გავაკეთოთ უცნობი ელფოსტის შემთხვევაში?</p>
+<div class="quiz-option"><input type="radio" name="q6" value="1"> გაანადგუროთ ან მიანიჭოთ ეჭვიანი სტატუსი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q6" value="0"> გავხსნათ ყველა ფაილი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q6" value="0"> ვაკლიკოთ ყველა ბმული <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>7. რა არის VPN?</p>
+<div class="quiz-option"><input type="radio" name="q7" value="1"> ვირტუალური პირადი ქსელი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q7" value="0"> ვირუსის დასუფთავების პროგრამა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q7" value="0"> პაროლის მართვის სისტემა <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>8. რა არის უსაფრთხო ინტერნეტ ჩეთი?</p>
+<div class="quiz-option"><input type="radio" name="q8" value="1"> მონაცემთა დაცვა და პრივატულობა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q8" value="0"> ყველასთვის ღია პირადი ინფორმაცია <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q8" value="0"> არ არსებობს <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>9. რა არის კიბერუსაფრთხოების ძირითადი პრინციპი?</p>
+<div class="quiz-option"><input type="radio" name="q9" value="1"> მონაცემთა კონფიდენციალურობა, მთლიანობა, ხელმისაწვდომობა <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q9" value="0"> მხოლოდ პაროლი ძლიერი <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q9" value="0"> მხოლოდ ანტივირუსი <span class="feedback"></span></div>
+</div>
+
+<div class="quiz-question">
+<p>10. რას უნდა მოვერიდოთ ინტერნეტში?</p>
+<div class="quiz-option"><input type="radio" name="q10" value="1"> უცნობი ბმულები და ფაილები <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q10" value="0"> მხოლოდ სოციალურ ქსელებს <span class="feedback"></span></div>
+<div class="quiz-option"><input type="radio" name="q10" value="0"> შესაძლებელია ყველაფერი <span class="feedback"></span></div>
+</div>
+
+<button onclick="checkQuiz()">✅ ტესტის შემოწმება</button>
+<div class="score-display" id="scoreDisplay"></div>
+</div>
+</section>
+
+<section id="video">
+<h2>🎥 საგანმანათლებო ვიდეოები</h2>
+<div class="video-grid">
+<div class="video-card"><h3>Fishing თავდასხმა</h3><a href="https://www.youtube.com/watch?v=BhGWnSeNXq0" target="_blank">▶ YouTube</a></div>
+<div class="video-card"><h3>უსაფრთხო პაროლები</h3><a href="https://www.youtube.com/watch?v=7U-RbOKanYs" target="_blank">▶ YouTube</a></div>
+<div class="video-card"><h3>Malware</h3><a href="https://www.youtube.com/watch?v=ooJlzIWXe70" target="_blank"> YouTube</a></div>
+</div>
+</section>
+
+<footer>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMuGH77ReYPfnqOxO5iuQuye4xqjwPSj2qA&s" alt="სკოლის ლოგო">
+<p class="school-name">გორის მე-10 საჯარო სკოლა</p>
+<p>© 2026 ავთანდილ ბაკლაროვი</p>
+<div class="social-links">
+<a href="https://www.facebook.com/share/18K5rzMpNa/?mibextid=wwXIfr" target="_blank">Facebook</a>
+</footer>
+
+<section id="contact">
+  <h2>📩 დაგვეკონტაქტეტ კითხვის შემთხვევაში</h2>
+
+  <form action="https://formspree.io/f/xpqjqkll" method="POST">
+    
+    <label>
+      შენი ელფოსტა:
+      <input type="email" name="email" placeholder="შეიყვანე ელფოსტა" required>
+    </label>
+    <br><br>
+
+    <label>
+      შენი მესიჯი:
+      <textarea name="message" placeholder="დაწერე შენი მესიჯი აქ..." rows="2" required></textarea>
+    </label>
+    <br><br>
+
+    <button type="submit">გაგზავნა</button>
+
+  </form>
+</section>
+
+<script>
+function checkQuiz(){
+  let score=0;
+  for(let i=1;i<=10;i++){
+    let selected=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!selected){alert('გთხოვთ უპასუხოთ ყველა კითხვას!'); return;}
+    if(selected.value==='1') score++;
+    let options=document.querySelectorAll('input[name="q'+i+'"]');
+    options.forEach(opt=>{
+      let fb=opt.parentElement.querySelector('.feedback');
+      if(opt.checked && opt.value==='1'){fb.textContent=' ✅ სწორი!'; fb.className='feedback correct'; fb.style.display='inline';}
+      else if(opt.checked && opt.value==='0'){fb.textContent=' ❌ არასწორი!'; fb.className='feedback incorrect'; fb.style.display='inline';}
+    });
+  }
+  let display=document.getElementById('scoreDisplay');
+  display.style.display='block';
+  display.innerHTML='🎯 თქვენი ქულა: '+score+'/10 ('+(score*10)+'%)';
+}
+</script>
+
+</body>
+</html>
